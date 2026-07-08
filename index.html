@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie Express</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="logo">🍔 Foodie Express</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#restaurants">Restaurants</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="cart-btn">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </button>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <h1>Delicious Food Delivered To Your Door</h1>
+
+            <p>
+                Order Pizza, Burgers, Biryani, Chinese,
+                South Indian and much more from your
+                favourite restaurants.
+            </p>
+
+            <a href="#restaurants" class="btn">
+                Order Now
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="food-banner.jpg" alt="Food Banner">
+        </div>
+
+    </section>
+
+    <!-- Restaurant Section -->
+    <section id="restaurants" class="restaurants">
+
+        <h2>Popular Restaurants</h2>
+
+        <div id="restaurant-list" class="restaurant-grid">
+
+        </div>
+
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+
+        <h2>Restaurant Menu</h2>
+
+        <div id="menu-list" class="menu-grid">
+
+        </div>
+
+    </section>
+
+    <!-- Cart Section -->
+    <section class="cart">
+
+        <h2>Your Cart</h2>
+
+        <div id="cart-items"></div>
+
+        <h3>
+            Delivery Fee :
+            ₹40
+        </h3>
+
+        <h2>
+            Total :
+            ₹<span id="total-price">0</span>
+        </h2>
+
+        <button id="checkout-btn">
+            Proceed to Checkout
+        </button>
+
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <h3>Foodie Express</h3>
+
+        <p>
+            Fresh Food | Fast Delivery | Best Prices
+        </p>
+
+        <p>
+            © 2026 Foodie Express. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="restaurants.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
